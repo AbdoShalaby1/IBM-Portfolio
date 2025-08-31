@@ -1,0 +1,300 @@
+body
+{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+header
+{
+    padding: 1rem;
+    background-color: #7600bc;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 0;
+}
+
+header nav
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header nav a
+{
+    color: lightgray;
+    margin: 1vw;
+    text-decoration: none;
+    font-size: clamp(10px, 1.4vw, 17px);
+}
+
+header nav a:hover
+{
+    color: white;
+    font-weight: bolder;
+    text-decoration: underline;
+}
+
+#aboutMe
+{
+    margin: 0.6%;
+    margin-left: 1.5%;
+    color: white;
+    font-size: clamp(10px, 1.4vw, 17px);
+}
+
+#aboutMe h1
+{
+    font-size: clamp(8px, 1.8vw, 26px);
+    margin-top: 0;
+    margin-bottom: 3%;
+}
+
+#aboutMe h2
+{
+    font-size: clamp(8px, 1.1vw, 26px);
+    margin: 0.1vw;
+    display: flex;
+    align-items: center;
+    gap: 0.5vw;
+}
+
+#aboutText
+{
+    display: flex;
+    flex-direction: column;
+    font-size: clamp(1rem, 2vw, 1.5625rem);
+}
+
+#summary
+{
+    display: flex;
+    flex-direction: row;
+}
+
+#aboutText h1
+{
+    font-size: clamp(22px, 3vw, 50px);
+    color: #7600bc;
+    margin-top: clamp(1rem, 6vw, 5rem);
+    margin-bottom: 0;
+}
+
+#aboutText p
+{
+    margin-right: clamp(0.1rem, 2vw, 3rem);
+    color: rgb(128,128,128);
+}
+
+#summary img
+{
+    width: clamp(100px, 30%, 600px);
+    object-fit: cover;
+    max-width: 100%;
+    margin: clamp(0.1rem, 4vw, 3rem);
+    margin-left: clamp(0.1rem, 6vw, 5rem);
+}
+
+
+#skills
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(192px, 1fr));
+    gap: 3rem;
+    padding: 1.5rem;
+    width: 80%;
+}
+
+h1:not(#aboutMe h1):not(#aboutText h1)
+{
+    font-size: clamp(28px, 5vw, 50px);
+    color: #7600bc;
+    margin-top: 1rem;
+    margin-bottom: 0;
+    margin: clamp(1rem, 4vw, 5rem);
+    margin-bottom: clamp(1rem, 2vw, 5rem);
+    width: fit-content;
+}
+
+.skill
+{
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 5px;
+    border: 1px solid black;
+    box-shadow: 0 3px 10px gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.skill img
+{
+    width: 20%;
+    
+}
+
+#projects hr {
+  border: 1px solid lightgray;
+  width: 60%;
+}
+
+.project-card {
+  margin: 0 15px 15px 30px;
+  padding-bottom: 5px;
+}
+
+.project-card h3 {
+  font-size: 25px;
+  margin-left: 30px;
+}
+
+.project-card li {
+  font-size: 20px;
+  margin-left: 30px;
+}
+
+#recommendations
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 350px));
+    gap: 2rem;
+    padding: 2rem;
+    padding-left: clamp(0.1rem, 6vw, 5rem);
+}
+
+.recommendation
+{
+    border: solid 1px grey;
+    border-radius: 8px;
+    padding: 1.5rem;
+    font-size: clamp(16px, 1.2vw, 40px);
+    font-style: italic;   
+}
+
+
+h2
+{
+    text-align: center;
+}
+
+
+input, textarea
+{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+    width: 100%;
+    padding: 0.6rem;
+    border-radius: 8px;
+    border: solid 1px black;
+}
+
+.flex_center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 0;
+}
+
+.introduction {
+  text-align: justify;
+  font-size: 30px;
+  text-align: center;
+  float: left;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  animation-duration: 5s;
+  position: relative;
+}
+
+fieldset {
+  display: flex;
+  flex-direction: column;  
+  align-content: center;
+  justify-content: center;
+  padding: 25px; 
+  border: thin solid white;
+  width: 50%;
+}
+
+button {
+  background-color: #fff;
+  border: 1px solid #7600bc;
+  color: #7600bc;
+  display: block;
+  border-radius: 6px;
+  text-align: center;
+  margin: 20px auto;
+  padding: 10px;
+  width: 2in;
+  font-size: 20px;
+}
+
+button:hover {
+  background-color: #7600bc;
+  border: 1px solid #7600bc;
+  color: #fff;
+  display: block;
+  border-radius: 6px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.popup {
+  width:400px;
+  background-color: #e8bcf0;
+  border-radius: 3mm;
+  top: 50%;
+  left:50%;
+  transform: translate(-50%,-50%);
+  text-align: center;
+  position: fixed;
+  /* padding: 30px; */
+  visibility: hidden;
+}
+
+.popup img {
+  padding-top: 20px;
+}
+
+.popup button {
+  background-color: #fff;
+  border: 1px solid #7600bc;
+  color: #7600bc;
+  display: block;
+  border-radius: 6px;
+  text-align: center;
+  margin: 50px;
+  padding: 10px;
+  width: 2in;
+  font-size: 20px;
+  margin-left: 25%;
+}
+
+.popup button:hover {
+  background-color: #fff;
+  border: 2px solid #7600bc;
+  color: #7600bc;
+  display: block;
+  font-weight: bolder;
+  text-align: center;
+  cursor: pointer;
+  margin-left: 25%;
+}
+
+.iconbutton{
+  width: 48px;
+  height: 48px;
+  border-radius: 100%;
+  background-color: #7600bc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  right: 3%;
+  bottom: 3%;
+  cursor: pointer;
+}
